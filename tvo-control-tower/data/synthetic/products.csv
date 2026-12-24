@@ -1,0 +1,9 @@
+product_id,supplier_id,name,gxp,restricted_ok,migration_cents
+PROD_001,SUP_001,Microsoft 365 E3,0,1,40000
+PROD_002,SUP_002,Confluence,0,0,80000
+PROD_003,SUP_003,Adobe Acrobat Pro,1,1,120000
+PROD_004,SUP_001,Microsoft Power BI Pro,0,0,160000
+PROD_005,SUP_005,ServiceNow ITSM,0,1,200000
+PROD_006,SUP_002,Jira Software,0,1,240000
+PROD_007,SUP_004,Salesforce Sales Cloud,0,1,280000
+PROD_008,SUP_003,Adobe Acrobat Sign,1,1,320000

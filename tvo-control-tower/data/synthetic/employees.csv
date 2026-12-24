@@ -1,0 +1,101 @@
+employee_id,department_id,alias,profile,departure_date,full_name,job_title,business_unit_id,manager_id
+EMP_001,DEPT_001,usr0001,STANDARD,,Rahul Sharma,Research Engineer,BU_001,EMP_096
+EMP_002,DEPT_002,usr0002,STANDARD,,Priya Singh,Validation Engineer,BU_001,EMP_097
+EMP_003,DEPT_003,usr0003,STANDARD,,Amit Verma,People Partner,BU_002,EMP_098
+EMP_004,DEPT_004,usr0004,STANDARD,2026-12-14,Neha Gupta,Financial Analyst,BU_002,EMP_099
+EMP_005,DEPT_005,svc_archive,SERVICE,,Collaboration Archive,Service Account,BU_003,EMP_100
+EMP_006,DEPT_001,usr0006,SEASONAL,,Ananya Joshi,Clinical Systems Analyst,BU_001,EMP_096
+EMP_007,DEPT_002,usr0007,TRANSITION,,Karan Mehta,Quality Specialist,BU_001,EMP_097
+EMP_008,DEPT_003,usr0008,STANDARD,,Kavya Das,Talent Acquisition Specialist,BU_002,EMP_098
+EMP_009,DEPT_004,usr0009,STANDARD,,Rohan Nair,Sourcing Specialist,BU_002,EMP_099
+EMP_010,DEPT_005,usr0010,STANDARD,,Meera Rao,IT Asset Analyst,BU_003,EMP_100
+EMP_011,DEPT_001,usr0011,STANDARD,,Dev Kapoor,Technical Program Manager,BU_001,EMP_096
+EMP_012,DEPT_002,usr0012,STANDARD,,Nisha Sen,Regulatory Affairs Analyst,BU_001,EMP_097
+EMP_013,DEPT_003,usr0013,STANDARD,,Vikram Roy,HR Operations Analyst,BU_002,EMP_098
+EMP_014,DEPT_004,usr0014,STANDARD,,Isha Kumar,Management Accountant,BU_002,EMP_099
+EMP_015,DEPT_005,usr0015,STANDARD,,Siddharth Shah,Service Delivery Manager,BU_003,EMP_100
+EMP_016,DEPT_001,usr0016,STANDARD,,Aditi Bhat,Research Engineer,BU_001,EMP_096
+EMP_017,DEPT_002,usr0017,STANDARD,,Nikhil Choudhury,Validation Engineer,BU_001,EMP_097
+EMP_018,DEPT_003,usr0018,STANDARD,,Divya Menon,People Partner,BU_002,EMP_098
+EMP_019,DEPT_004,usr0019,STANDARD,,Kabir Reddy,Financial Analyst,BU_002,EMP_099
+EMP_020,DEPT_005,usr0020,STANDARD,,Sneha Jain,Application Engineer,BU_003,EMP_100
+EMP_021,DEPT_001,usr0021,STANDARD,,Rahul Gupta,Clinical Systems Analyst,BU_001,EMP_096
+EMP_022,DEPT_002,usr0022,STANDARD,,Priya Patel,Quality Specialist,BU_001,EMP_097
+EMP_023,DEPT_003,usr0023,STANDARD,,Amit Joshi,Talent Acquisition Specialist,BU_002,EMP_098
+EMP_024,DEPT_004,usr0024,STANDARD,,Neha Mehta,Sourcing Specialist,BU_002,EMP_099
+EMP_025,DEPT_005,usr0025,STANDARD,,Arjun Das,IT Asset Analyst,BU_003,EMP_100
+EMP_026,DEPT_001,usr0026,STANDARD,,Ananya Nair,Technical Program Manager,BU_001,EMP_096
+EMP_027,DEPT_002,usr0027,STANDARD,,Karan Rao,Regulatory Affairs Analyst,BU_001,EMP_097
+EMP_028,DEPT_003,usr0028,STANDARD,,Kavya Kapoor,HR Operations Analyst,BU_002,EMP_098
+EMP_029,DEPT_004,usr0029,STANDARD,,Rohan Sen,Management Accountant,BU_002,EMP_099
+EMP_030,DEPT_005,usr0030,STANDARD,,Meera Roy,Service Delivery Manager,BU_003,EMP_100
+EMP_031,DEPT_001,usr0031,STANDARD,,Dev Kumar,Research Engineer,BU_001,EMP_096
+EMP_032,DEPT_002,usr0032,STANDARD,,Nisha Shah,Validation Engineer,BU_001,EMP_097
+EMP_033,DEPT_003,usr0033,STANDARD,,Vikram Bhat,People Partner,BU_002,EMP_098
+EMP_034,DEPT_004,usr0034,STANDARD,,Isha Choudhury,Financial Analyst,BU_002,EMP_099
+EMP_035,DEPT_005,usr0035,STANDARD,,Siddharth Menon,Application Engineer,BU_003,EMP_100
+EMP_036,DEPT_001,usr0036,STANDARD,,Aditi Reddy,Clinical Systems Analyst,BU_001,EMP_096
+EMP_037,DEPT_002,usr0037,STANDARD,,Nikhil Jain,Quality Specialist,BU_001,EMP_097
+EMP_038,DEPT_003,usr0038,STANDARD,,Divya Sharma,Talent Acquisition Specialist,BU_002,EMP_098
+EMP_039,DEPT_004,usr0039,STANDARD,,Kabir Singh,Sourcing Specialist,BU_002,EMP_099
+EMP_040,DEPT_005,usr0040,STANDARD,,Sneha Verma,IT Asset Analyst,BU_003,EMP_100
+EMP_041,DEPT_001,usr0041,STANDARD,,Rahul Mehta,Technical Program Manager,BU_001,EMP_096
+EMP_042,DEPT_002,usr0042,STANDARD,,Priya Das,Regulatory Affairs Analyst,BU_001,EMP_097
+EMP_043,DEPT_003,usr0043,STANDARD,,Amit Nair,HR Operations Analyst,BU_002,EMP_098
+EMP_044,DEPT_004,usr0044,STANDARD,,Neha Rao,Management Accountant,BU_002,EMP_099
+EMP_045,DEPT_005,usr0045,STANDARD,,Arjun Kapoor,Service Delivery Manager,BU_003,EMP_100
+EMP_046,DEPT_001,usr0046,STANDARD,,Ananya Sen,Research Engineer,BU_001,EMP_096
+EMP_047,DEPT_002,usr0047,STANDARD,,Karan Roy,Validation Engineer,BU_001,EMP_097
+EMP_048,DEPT_003,usr0048,STANDARD,,Kavya Kumar,People Partner,BU_002,EMP_098
+EMP_049,DEPT_004,usr0049,STANDARD,,Rohan Shah,Financial Analyst,BU_002,EMP_099
+EMP_050,DEPT_005,usr0050,STANDARD,,Meera Bhat,Application Engineer,BU_003,EMP_100
+EMP_051,DEPT_001,usr0051,STANDARD,,Dev Choudhury,Clinical Systems Analyst,BU_001,EMP_096
+EMP_052,DEPT_002,usr0052,STANDARD,,Nisha Menon,Quality Specialist,BU_001,EMP_097
+EMP_053,DEPT_003,usr0053,STANDARD,,Vikram Reddy,Talent Acquisition Specialist,BU_002,EMP_098
+EMP_054,DEPT_004,usr0054,STANDARD,,Isha Jain,Sourcing Specialist,BU_002,EMP_099
+EMP_055,DEPT_005,usr0055,STANDARD,,Siddharth Sharma,IT Asset Analyst,BU_003,EMP_100
+EMP_056,DEPT_001,usr0056,STANDARD,,Aditi Singh,Technical Program Manager,BU_001,EMP_096
+EMP_057,DEPT_002,usr0057,STANDARD,,Nikhil Verma,Regulatory Affairs Analyst,BU_001,EMP_097
+EMP_058,DEPT_003,usr0058,STANDARD,,Divya Gupta,HR Operations Analyst,BU_002,EMP_098
+EMP_059,DEPT_004,usr0059,STANDARD,,Kabir Patel,Management Accountant,BU_002,EMP_099
+EMP_060,DEPT_005,usr0060,STANDARD,,Sneha Joshi,Service Delivery Manager,BU_003,EMP_100
+EMP_061,DEPT_001,usr0061,STANDARD,,Rahul Rao,Research Engineer,BU_001,EMP_096
+EMP_062,DEPT_002,usr0062,STANDARD,,Priya Kapoor,Validation Engineer,BU_001,EMP_097
+EMP_063,DEPT_003,usr0063,STANDARD,,Amit Sen,People Partner,BU_002,EMP_098
+EMP_064,DEPT_004,usr0064,STANDARD,,Neha Roy,Financial Analyst,BU_002,EMP_099
+EMP_065,DEPT_005,usr0065,STANDARD,,Arjun Kumar,Application Engineer,BU_003,EMP_100
+EMP_066,DEPT_001,usr0066,STANDARD,,Ananya Shah,Clinical Systems Analyst,BU_001,EMP_096
+EMP_067,DEPT_002,usr0067,STANDARD,,Karan Bhat,Quality Specialist,BU_001,EMP_097
+EMP_068,DEPT_003,usr0068,STANDARD,,Kavya Choudhury,Talent Acquisition Specialist,BU_002,EMP_098
+EMP_069,DEPT_004,usr0069,STANDARD,,Rohan Menon,Sourcing Specialist,BU_002,EMP_099
+EMP_070,DEPT_005,usr0070,STANDARD,,Meera Reddy,IT Asset Analyst,BU_003,EMP_100
+EMP_071,DEPT_001,usr0071,STANDARD,,Dev Jain,Technical Program Manager,BU_001,EMP_096
+EMP_072,DEPT_002,usr0072,STANDARD,,Nisha Sharma,Regulatory Affairs Analyst,BU_001,EMP_097
+EMP_073,DEPT_003,usr0073,STANDARD,,Vikram Singh,HR Operations Analyst,BU_002,EMP_098
+EMP_074,DEPT_004,usr0074,STANDARD,,Isha Verma,Management Accountant,BU_002,EMP_099
+EMP_075,DEPT_005,usr0075,STANDARD,,Siddharth Gupta,Service Delivery Manager,BU_003,EMP_100
+EMP_076,DEPT_001,usr0076,STANDARD,,Aditi Patel,Research Engineer,BU_001,EMP_096
+EMP_077,DEPT_002,usr0077,STANDARD,,Nikhil Joshi,Validation Engineer,BU_001,EMP_097
+EMP_078,DEPT_003,usr0078,STANDARD,,Divya Mehta,People Partner,BU_002,EMP_098
+EMP_079,DEPT_004,usr0079,STANDARD,,Kabir Das,Financial Analyst,BU_002,EMP_099
+EMP_080,DEPT_005,usr0080,STANDARD,,Sneha Nair,Application Engineer,BU_003,EMP_100
+EMP_081,DEPT_001,usr0081,STANDARD,,Rahul Roy,Clinical Systems Analyst,BU_001,EMP_096
+EMP_082,DEPT_002,usr0082,STANDARD,,Priya Kumar,Quality Specialist,BU_001,EMP_097
+EMP_083,DEPT_003,usr0083,STANDARD,,Amit Shah,Talent Acquisition Specialist,BU_002,EMP_098
+EMP_084,DEPT_004,usr0084,STANDARD,,Neha Bhat,Sourcing Specialist,BU_002,EMP_099
+EMP_085,DEPT_005,usr0085,STANDARD,,Arjun Choudhury,IT Asset Analyst,BU_003,EMP_100
+EMP_086,DEPT_001,usr0086,STANDARD,,Ananya Menon,Technical Program Manager,BU_001,EMP_096
+EMP_087,DEPT_002,usr0087,STANDARD,,Karan Reddy,Regulatory Affairs Analyst,BU_001,EMP_097
+EMP_088,DEPT_003,usr0088,STANDARD,,Kavya Jain,HR Operations Analyst,BU_002,EMP_098
+EMP_089,DEPT_004,usr0089,STANDARD,,Rohan Sharma,Management Accountant,BU_002,EMP_099
+EMP_090,DEPT_005,usr0090,STANDARD,,Meera Singh,Service Delivery Manager,BU_003,EMP_100
+EMP_091,DEPT_001,usr0091,STANDARD,,Dev Verma,Research Engineer,BU_001,EMP_096
+EMP_092,DEPT_002,usr0092,STANDARD,,Nisha Gupta,Validation Engineer,BU_001,EMP_097
+EMP_093,DEPT_003,usr0093,STANDARD,,Vikram Patel,People Partner,BU_002,EMP_098
+EMP_094,DEPT_004,usr0094,STANDARD,,Isha Joshi,Financial Assurance Manager,BU_002,EMP_099
+EMP_095,DEPT_005,usr0095,STANDARD,,Siddharth Mehta,Application Engineer,BU_003,EMP_100
+EMP_096,DEPT_001,usr0096,STANDARD,,Aditi Das,Director of Research,BU_001,EMP_100
+EMP_097,DEPT_002,usr0097,STANDARD,,Nikhil Nair,Head of Quality,BU_001,EMP_100
+EMP_098,DEPT_003,usr0098,STANDARD,,Divya Rao,HR Director,BU_002,EMP_100
+EMP_099,DEPT_004,usr0099,STANDARD,,Kabir Kapoor,Finance Controller,BU_002,EMP_100
+EMP_100,DEPT_005,usr0100,STANDARD,,Sneha Sen,Chief Information Officer,BU_003,

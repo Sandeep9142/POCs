@@ -1,0 +1,11 @@
+case_id,contract_id,license_id,usage_id,term_id,category,opened_date,status,owner_id,finding
+QC_001,CON_001,LIC_008,USE_048,,USAGE,2026-12-24,OPEN,EMP_100,No telemetry at month end.
+QC_002,CON_001,LIC_009,USE_054,,USAGE,2026-12-24,IN_REVIEW,EMP_100,Telemetry is more than 30 days old.
+QC_003,CON_003,,,TERM_010,CONTRACT,2026-12-24,OPEN,EMP_097,Confirm notice channel before extension.
+QC_004,CON_008,,,TERM_031,CONTRACT,2026-12-24,IN_REVIEW,EMP_097,Agree deletion period for signing records.
+QC_005,CON_003,LIC_042,,TERM_011,PROTECTION,2026-12-24,HOLD,EMP_097,Validated seat is locked until expiry.
+QC_006,CON_008,,,TERM_031,COMPLIANCE,2026-12-24,HOLD,EMP_097,Require Quality approval for signature workflow migration.
+QC_007,CON_001,,,TERM_004,VERIFICATION,2026-12-24,IN_REVIEW,EMP_100,Review disputed P1 response time with the service owner.
+QC_008,CON_001,LIC_005,,,PROTECTION,2026-12-24,HOLD,EMP_100,Preserve the archive service account.
+QC_009,CON_001,LIC_004,,,IDENTITY,2026-12-24,OPEN,EMP_098,Confirm access closure for departed employee.
+QC_010,CON_001,LIC_006,,,VERIFICATION,2026-12-24,HOLD,EMP_096,Confirm seasonal return before reassignment.

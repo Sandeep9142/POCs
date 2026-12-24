@@ -1,0 +1,11 @@
+contract_id,product_id,start_date,end_date,status,notice_days,auto_renew,uplift_bps,growth_bps,review_clause,currency,pdf_file,supplier_id,description,billing_cycle,annual_fee_cents
+CON_001,PROD_001,2025-09-01,2027-01-28,ACTIVE,30,1,500,1000,NONE,USD,CON_001.pdf,SUP_001,Microsoft 365 E3 - Research and Development subscription,MONTHLY,720000
+CON_002,PROD_002,2025-08-01,2027-02-22,ACTIVE,60,1,300,500,NONE,USD,CON_002.pdf,SUP_002,Confluence - Quality Assurance subscription,MONTHLY,660000
+CON_003,PROD_003,2025-07-01,2027-01-08,ACTIVE,45,0,0,0,NOTICE_CHANNEL,USD,CON_003.pdf,SUP_003,Adobe Acrobat Pro - Human Resources subscription,ANNUAL,900000
+CON_004,PROD_004,2025-06-01,2027-06-22,ACTIVE,90,1,400,1000,NONE,USD,CON_004.pdf,SUP_001,Microsoft Power BI Pro - Finance subscription,MONTHLY,1176000
+CON_005,PROD_005,2025-05-01,2027-03-24,ACTIVE,60,1,250,500,NONE,USD,CON_005.pdf,SUP_005,ServiceNow ITSM - Information Technology subscription,MONTHLY,1152000
+CON_006,PROD_006,2025-04-01,2027-04-23,ACTIVE,30,0,350,0,NONE,USD,CON_006.pdf,SUP_002,Jira Software - Research and Development subscription,MONTHLY,1620000
+CON_007,PROD_007,2025-09-01,2027-09-20,ACTIVE,90,1,600,1000,NONE,USD,CON_007.pdf,SUP_004,Salesforce Sales Cloud - Quality Assurance subscription,MONTHLY,1260000
+CON_008,PROD_008,2025-08-01,2027-02-07,ACTIVE,30,1,200,500,DELETION_WINDOW,USD,CON_008.pdf,SUP_003,Adobe Acrobat Sign - Human Resources subscription,ANNUAL,1716000
+CON_009,PROD_005,2025-07-01,2027-12-24,ACTIVE,60,0,300,0,NONE,USD,CON_009.pdf,SUP_005,ServiceNow ITSM - Finance subscription,MONTHLY,1440000
+CON_010,PROD_006,2025-06-01,2026-11-30,EXPIRED,45,0,0,1000,NONE,USD,CON_010.pdf,SUP_002,Jira Software - Information Technology subscription,MONTHLY,1950000

@@ -1,0 +1,11 @@
+approval_id,opportunity_id,approver_id,role,requested_date,decision_date,status,comment
+APR_001,OPP_001,EMP_099,Finance Controller,2026-10-21,2026-10-24,APPROVED,Reconcile the analytics rebate against the final invoice.
+APR_002,OPP_002,EMP_099,Finance Controller,2026-10-22,2026-10-25,APPROVED,Duplicate add-on confirmed by the billing owner.
+APR_003,OPP_003,EMP_100,Chief Information Officer,2026-10-23,2026-10-26,APPROVED,Apply signed support amendment in the next cycle.
+APR_004,OPP_004,EMP_099,Finance Controller,2026-10-24,2026-10-27,APPROVED,Support concession signed for one billing period.
+APR_005,OPP_005,EMP_100,Chief Information Officer,2026-12-05,2026-12-08,APPROVED,Approve the forecast for sourcing review only.
+APR_006,OPP_006,EMP_100,Chief Information Officer,2026-12-06,,PENDING,Awaiting owner confirmation of the renewal floor.
+APR_007,OPP_007,EMP_096,Director of Research,2026-12-07,2026-12-10,REJECTED,The proposed space does not support controlled content.
+APR_008,OPP_008,EMP_097,Head of Quality,2026-12-08,2026-12-11,REVISION_REQUESTED,Provide the validated configuration and channel evidence.
+APR_009,OPP_009,EMP_097,Head of Quality,2026-12-09,2026-12-12,ESCALATED,Refer the retention ambiguity to Legal.
+APR_010,OPP_010,EMP_099,Finance Controller,2026-12-10,,PENDING,Check the pipeline for new sales hires.

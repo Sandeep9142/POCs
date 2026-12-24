@@ -1,0 +1,41 @@
+term_id,contract_id,section,category,clause,review_required
+TERM_001,CON_001,1.2,PRICE,"USD 7,200 annual rate for 30 seats from 2025-09-01 through 2027-01-28.",0
+TERM_002,CON_001,1.3,RENEWAL,Automatic extension unless cancelled. Give 30 days notice. Renewal uplift 5.00%.,0
+TERM_003,CON_001,1.2-1.5,RESTRICTION,Minimum 22 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_004,CON_001,2.1-2.4,SLA,P1 response/resolution 15/120 minutes. P2 60/480 minutes. Either miss earns 3% capped at 5% monthly. Exclude approved maintenance. File within 45 days.,0
+TERM_005,CON_002,1.2,PRICE,"USD 6,600 annual rate for 22 seats from 2025-08-01 through 2027-02-22.",0
+TERM_006,CON_002,1.3,RENEWAL,Automatic extension unless cancelled. Give 60 days notice. Renewal uplift 3.00%.,0
+TERM_007,CON_002,1.2-1.5,RESTRICTION,Minimum 17 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_008,CON_002,2.1-2.4,SLA,P1 response/resolution 15/120 minutes. P2 60/480 minutes. Either miss earns 3% capped at 5% monthly. Exclude approved maintenance. File within 45 days.,0
+TERM_009,CON_003,1.2,PRICE,"USD 9,000 annual rate for 25 seats from 2025-07-01 through 2027-01-08.",0
+TERM_010,CON_003,1.3,RENEWAL,Signed extension required. Give 45 days notice. Renewal uplift 0.00%. Notice channel unspecified.,1
+TERM_011,CON_003,1.2-1.5,RESTRICTION,Minimum 20 seats at renewal. Named seats remain locked for the term. Termination for breach after a 30-day cure period.,0
+TERM_012,CON_003,2.1-2.4,SLA,P1 response/resolution 10/90 minutes. P2 45/360 minutes. Either miss earns 4% capped at 8% monthly. Exclude approved maintenance. File within 30 days.,0
+TERM_013,CON_004,1.2,PRICE,"USD 11,760 annual rate for 28 seats from 2025-06-01 through 2027-06-22. A 10% introductory discount applied through 2026-05-31.",0
+TERM_014,CON_004,1.3,RENEWAL,Automatic extension unless cancelled. Give 90 days notice. Renewal uplift 4.00%.,0
+TERM_015,CON_004,1.2-1.5,RESTRICTION,Minimum 23 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_016,CON_004,2.1-2.4,SLA,P1 response/resolution 15/120 minutes. P2 60/480 minutes. Either miss earns 3% capped at 5% monthly. Exclude approved maintenance. File within 45 days.,0
+TERM_017,CON_005,1.2,PRICE,"USD 11,520 annual rate for 24 seats from 2025-05-01 through 2027-03-24. Includes 10% maintenance.",0
+TERM_018,CON_005,1.3,RENEWAL,Automatic extension unless cancelled. Give 60 days notice. Renewal uplift 2.50%.,0
+TERM_019,CON_005,1.2-1.5,RESTRICTION,Minimum 19 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_020,CON_005,2.1-2.4,SLA,P1 response/resolution 10/90 minutes. P2 45/360 minutes. Either miss earns 4% capped at 8% monthly. Exclude approved maintenance. File within 30 days.,0
+TERM_021,CON_006,1.2,PRICE,"USD 16,200 annual rate for 30 seats from 2025-04-01 through 2027-04-23.",0
+TERM_022,CON_006,1.3,RENEWAL,Signed extension required. Give 30 days notice. Renewal uplift 3.50%.,0
+TERM_023,CON_006,1.2-1.5,RESTRICTION,Minimum 25 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_024,CON_006,2.1-2.4,SLA,P1 response/resolution 15/120 minutes. P2 60/480 minutes. Either miss earns 3% capped at 5% monthly. Exclude approved maintenance. File within 45 days.,0
+TERM_025,CON_007,1.2,PRICE,"USD 12,600 annual rate for 21 seats from 2025-09-01 through 2027-09-20.",0
+TERM_026,CON_007,1.3,RENEWAL,Automatic extension unless cancelled. Give 90 days notice. Renewal uplift 6.00%.,0
+TERM_027,CON_007,1.2-1.5,RESTRICTION,Minimum 16 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_028,CON_007,2.1-2.4,SLA,P1 response/resolution 15/120 minutes. P2 60/480 minutes. Either miss earns 3% capped at 5% monthly. Exclude approved maintenance. File within 45 days.,0
+TERM_029,CON_008,1.2,PRICE,"USD 17,160 annual rate for 26 seats from 2025-08-01 through 2027-02-07.",0
+TERM_030,CON_008,1.3,RENEWAL,Automatic extension unless cancelled. Give 30 days notice. Renewal uplift 2.00%.,0
+TERM_031,CON_008,1.2-1.5,RESTRICTION,Minimum 21 seats at renewal. Named seats remain locked for the term. Termination for breach after a 30-day cure period. Deletion window unspecified.,1
+TERM_032,CON_008,2.1-2.4,SLA,P1 response/resolution 10/90 minutes. P2 45/360 minutes. Either miss earns 4% capped at 8% monthly. Exclude approved maintenance. File within 30 days.,0
+TERM_033,CON_009,1.2,PRICE,"USD 14,400 annual rate for 20 seats from 2025-07-01 through 2027-12-24. Includes 10% maintenance.",0
+TERM_034,CON_009,1.3,RENEWAL,Signed extension required. Give 60 days notice. Renewal uplift 3.00%.,0
+TERM_035,CON_009,1.2-1.5,RESTRICTION,Minimum 15 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_036,CON_009,2.1-2.4,SLA,P1 response/resolution 15/120 minutes. P2 60/480 minutes. Either miss earns 3% capped at 5% monthly. Exclude approved maintenance. File within 45 days.,0
+TERM_037,CON_010,1.2,PRICE,"USD 19,500 annual rate for 25 seats from 2025-06-01 through 2026-11-30.",0
+TERM_038,CON_010,1.3,RENEWAL,Signed extension required. Give 45 days notice. Renewal uplift 0.00%.,0
+TERM_039,CON_010,1.2-1.5,RESTRICTION,Minimum 20 seats at renewal. Remove the previous grant before reassignment. Termination for breach after a 30-day cure period.,0
+TERM_040,CON_010,2.1-2.4,SLA,P1 response/resolution 15/120 minutes. P2 60/480 minutes. Either miss earns 3% capped at 5% monthly. Exclude approved maintenance. File within 45 days.,0

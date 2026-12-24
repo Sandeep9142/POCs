@@ -1,0 +1,16 @@
+[project]
+name = "tvo-control-tower"
+version = "0.1.0"
+description = "Offline TVO Phase 1 fixtures and validation"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+packages = []
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]

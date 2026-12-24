@@ -1,0 +1,6 @@
+department_id,name,cost_center,business_unit_id
+DEPT_001,Research and Development,CC-110,BU_001
+DEPT_002,Quality Assurance,CC-210,BU_001
+DEPT_003,Human Resources,CC-310,BU_002
+DEPT_004,Finance,CC-410,BU_002
+DEPT_005,Information Technology,CC-510,BU_003
